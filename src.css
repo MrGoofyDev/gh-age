@@ -48,26 +48,21 @@
 
   .ad-banner-slot iframe {
     display: block;
-    position: absolute !important;
-    top: 0;
-    left: 0;
-    width: 728px !important;
-    max-width: none !important;
-    height: 90px !important;
+    width: 100% !important;
+    height: 100% !important;
     border: 0;
-    transform-origin: top left !important;
   }
 
   .ad-rectangle-slot {
-    width: 300px;
-    max-width: 100%;
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 300 / 250;
   }
 
   .ad-rectangle-slot iframe {
     display: block;
     width: 100% !important;
-    max-width: 300px;
-    height: 250px !important;
+    height: 100% !important;
     border: 0;
   }
 

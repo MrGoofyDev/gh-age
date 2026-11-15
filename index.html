@@ -21,9 +21,9 @@
         .site-header{isolation:isolate;position:sticky;top:0;z-index:1000}
         .ad-placement{isolation:isolate;position:relative;z-index:0}
         .ad-banner-slot{width:100%;max-width:728px;aspect-ratio:728/90;position:relative;overflow:hidden}
-        .ad-banner-slot iframe{display:block;position:absolute!important;top:0;left:0;width:728px!important;max-width:none!important;height:90px!important;border:0;transform-origin:top left!important}
-        .ad-rectangle-slot{width:300px;max-width:100%}
-        .ad-rectangle-slot iframe{display:block;width:100%!important;max-width:300px;height:250px!important;border:0}
+        .ad-banner-slot iframe{display:block;width:100%!important;height:100%!important;border:0}
+        .ad-rectangle-slot{width:100%;max-width:300px;aspect-ratio:300/250}
+        .ad-rectangle-slot iframe{display:block;width:100%!important;height:100%!important;border:0}
         .mx-auto{margin-left:auto;margin-right:auto}
         .mb-1{margin-bottom:.25rem}
         .mb-4{margin-bottom:1rem}
@@ -102,9 +102,9 @@
             .md\:text-5xl{font-size:3rem;line-height:1}
         }
     </style>
-    <link rel="preload" href="/style.css?v=1.1.4" as="style" fetchpriority="high">
-    <link rel="stylesheet" href="/style.css?v=1.1.4" media="print" onload="this.onload=null;this.media='all'">
-    <noscript><link rel="stylesheet" href="/style.css?v=1.1.4"></noscript>
+    <link rel="preload" href="/style.css?v=1.1.5" as="style" fetchpriority="high">
+    <link rel="stylesheet" href="/style.css?v=1.1.5" media="print" onload="this.onload=null;this.media='all'">
+    <noscript><link rel="stylesheet" href="/style.css?v=1.1.5"></noscript>
 
     <!-- Primary Meta Tags -->
     <title>GitHub Account Age Checker | Find Account Creation Date</title>
@@ -112,7 +112,6 @@
     <meta name="author" content="GitHub Age Checker Team">
     <link rel="canonical" href="https://gh-age.pages.dev/">
     <meta name="google-site-verification" content="jJ6F0WpqavFepFceG_253OSgBK0BWcswCqmt00mWCiI">
-    <link rel="preconnect" href="https://www.highrevenueformat.com" crossorigin>
     <link rel="ard" href="https://gh-age.pages.dev/.well-known/ard.json">
     
     <!-- Verification -->
@@ -144,7 +143,6 @@
     <meta name="twitter:description" content="Check when a public GitHub account was created and calculate its age with a live counter.">
     <meta name="twitter:image" content="https://gh-age.pages.dev/og-image.jpg">
 
-    <script defer src="/ads.js?v=1.0.0"></script>
     <script defer src="/app.js?v=1.1.0"></script>
 
     <!-- JSON-LD Schema: WebApplication -->
@@ -186,16 +184,13 @@
 
     <main id="main-content" class="container mx-auto px-4 py-12">
         <div class="ad-placement mb-12 flex flex-col items-center"><span class="text-[10px] uppercase tracking-widest text-gray-500 mb-1">Advertisement</span><div class="ad-banner-slot w-full flex items-center justify-center overflow-hidden">
+            <div id="adslab-banner-unit-9jrrblbqx"></div>
             <script>
-              atOptions = {
-                'key' : '433319836703c5a991b59400e6a0d6d9',
-                'format' : 'iframe',
-                'height' : 90,
-                'width' : 728,
-                'params' : {}
-              };
+                (window.adslab_banners = window.adslab_banners || []).push({
+                    id: "unit-9jrrblbqx",
+                    container: "adslab-banner-unit-9jrrblbqx"
+                });
             </script>
-            <script src="https://www.highrevenueformat.com/433319836703c5a991b59400e6a0d6d9/invoke.js"></script>
         </div></div>
 
         <!-- Main Checker Section -->
@@ -334,17 +329,14 @@
                 </div>
             </div>
         </article>
-        <div class="ad-placement mb-16 flex flex-col items-center"><span class="text-[10px] uppercase tracking-widest text-gray-500 mb-1">Advertisement</span><div class="ad-rectangle-slot h-[250px] flex items-center justify-center overflow-hidden shadow-sm">
+        <div class="ad-placement mb-16 flex flex-col items-center"><span class="text-[10px] uppercase tracking-widest text-gray-500 mb-1">Advertisement</span><div class="ad-rectangle-slot flex items-center justify-center overflow-hidden shadow-sm">
+            <div id="adslab-banner-unit-u1kxzpczt"></div>
             <script>
-              atOptions = {
-                'key' : '336ea1d37c36efa7507431ab6f75bb90',
-                'format' : 'iframe',
-                'height' : 250,
-                'width' : 300,
-                'params' : {}
-              };
+                (window.adslab_banners = window.adslab_banners || []).push({
+                    id: "unit-u1kxzpczt",
+                    container: "adslab-banner-unit-u1kxzpczt"
+                });
             </script>
-            <script src="https://www.highrevenueformat.com/336ea1d37c36efa7507431ab6f75bb90/invoke.js"></script>
         </div></div>
 
         <!-- FAQ Section -->
@@ -412,6 +404,6 @@
             </p>
         </div>
     </footer>
-
+    <script src="https://serve.adslab.me/api/banner/js" async></script>
 </body>
 </html>
