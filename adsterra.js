@@ -3,11 +3,6 @@ const adUnits = {
         key: "433319836703c5a991b59400e6a0d6d9",
         width: 728,
         height: 90
-    },
-    "300x250": {
-        key: "336ea1d37c36efa7507431ab6f75bb90",
-        width: 300,
-        height: 250
     }
 };
 
